@@ -10,7 +10,8 @@ class pelota {
         this.velX = random(1, 5);
         this.velY = random(-5, 5);
 
-this.nuevoColor = color(random(30,200), random(10,50), random(10,50), 200);
+    this.nuevoColor = color(random(60,200), random(0,0), random(0,0), 180);
+    this.nuevoColor2 = color(random(0,0), random(0,120), random(0,120));
     }
 
     actualizar(){
@@ -32,9 +33,12 @@ this.nuevoColor = color(random(30,200), random(10,50), random(10,50), 200);
     
         fill(this.nuevoColor);
         strokeWeight(2);
-        stroke("#5f20ddff");
+        stroke(this.nuevoColor2);
         circle( this.posx, this.posy, this.diam);
-    
+        fill(this.nuevoColor2);
+        square( this.posx, this.posy, this.diam / 2);
+        fill(this.nuevoColor);
+        ellipse( this.posx, this.posy, this.diam / 3);
     }
 
 }

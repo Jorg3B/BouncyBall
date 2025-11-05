@@ -8,11 +8,12 @@ function setup() {
     let nuevaPelota = new pelota();
     pelotas[i] = nuevaPelota;
     }    
+    rectMode(CENTER);
 }
 
 
 function draw() {
-    background(80);
+    background(20, 0, 40);
 
     for (let i = 0; i < NP; i++) {
         pelotas[i].actualizar();
